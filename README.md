@@ -6,8 +6,8 @@
 - Güvenli
 ### Nerelerde Kullanılır?
 **Lanux Auth** Kolay Bir Şekilde Her Uygulamaya Entegre Edilebilir.
-- Laxord
-- CM (CodeMode)
+- Axiro
+- Code4Ever
 
 Lanux Auth'u Kendi Programınızda Kullanmak İçin Bana Ulaşabilirsiniz
 ----------------
